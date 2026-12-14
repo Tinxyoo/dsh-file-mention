@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-file-mention',
+  id: '@tinxyoo/dsh-file-mention',
   factory(require) {
     const React = require('react');
     const { useEffect, useLayoutEffect, useRef, useState } = React;
