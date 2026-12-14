@@ -1,6 +1,6 @@
 {
-  "name": "dsh-file-mention",
-  "version": "1.0.0",
+  "name": "@tinxyoo/dsh-file-mention",
+  "version": "1.0.1",
   "description": "为 DeepSeek Harness 右侧目录树面板文件，以及文件里选中的内容，提供可一键引用到输入框的功能。",
   "type": "module",
   "license": "MIT",
